@@ -54,8 +54,15 @@ _In this section provide a brief summary of the reference information plan to pr
 ### <Freestyle Heading>
 _Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
 
-# This is a Suus table test
+# Suus table test
 
 Eerste header | Tweede header | Derde header
 --- | --- | ---
 | A | B | C | 
+
+# Suus create a mail link
+
+Just like any web link, but start with mailto:
+[e-mail address](mailto:e-mail address)
+
+[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
