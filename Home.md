@@ -62,7 +62,10 @@ Eerste header | Tweede header | Derde header
 
 # Suus create a mail link
 
-Just like any web link, but start with mailto:
+Just like any web link. 
+Between brackets is what you see. 
+Then put mailto:
 [e-mail address](mailto:e-mail address)
+With this link, user can send a mail directly.
 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
