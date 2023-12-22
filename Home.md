@@ -90,8 +90,6 @@ With this link, user can send a mail directly.
 
 # Suus inserted video
 
-
-
 <div align="left">
 <a href="https://www.youtube.com/watch?v=qnnkAWP55Ww">
 <img src="https://img.youtube.com/vi/Z-vZuBXoCmk/o.jpg" style="width:100%;">
