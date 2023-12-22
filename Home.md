@@ -1,12 +1,13 @@
 # Suus Table of Contents
-[Eerste heading](#Heading-1A)
-[Tweede heading](#Heading-1B)
+1) [Dit is heading 1A](#Heading-1A)
+2. [Dit is heading 1B](#Heading-1B)
+3. [Hier typ ik heading 2](#heading-2)
 
 # Heading 1A
 
 Text under heading 1A.
 
-# Heading 1B
+## Heading 1B
 
 Text under heading 1B.
 
@@ -86,5 +87,17 @@ With this link, user can send a mail directly.
 
 # Suus image test
 ![](https://github.com/suzannevanratingen/suzanne-writing-samples/blob/main/Cheescake.png)
+
+# Suus inserted video
+
+
+
+<div align="left">
+<a href="https://www.youtube.com/watch?v=qnnkAWP55Ww">
+<img src="https://img.youtube.com/vi/Z-vZuBXoCmk/o.jpg" style="width:100%;">
+</a>
+</div>
+
+
 
 
