@@ -1,12 +1,22 @@
-# Heading 1
+# Heading 1A
 
-Here is my text.
+Text under heading 1A.
+
+# Heading 1B
+
+Text under heading 1B.
 
 ## Heading 2
 
+Text under heading 2.
+
 ### Heading 3
 
+Text under heading 3.
+
 #### Heading 4
+
+Text under heading 4.
 
 Welcome to the suzanne-writing-samples wiki!
 
