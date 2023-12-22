@@ -92,7 +92,7 @@ With this link, user can send a mail directly.
 
 <div align="left">
 <a href="https://www.youtube.com/watch?v=qnnkAWP55Ww">
-<img src="https://img.youtube.com/vi/Z-vZuBXoCmk/o.jpg" style="width:100%;">
+<img src="https://img.youtube.com/vi/qnnkAWP55Ww/O.jpg" style="width:100%;">
 </a>
 </div>
 
