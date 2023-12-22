@@ -1,3 +1,7 @@
+# Suus Table of Contents
+[Eerste heading](#Heading-1A)
+[Tweede heading](#Heading-1B)
+
 # Heading 1A
 
 Text under heading 1A.
